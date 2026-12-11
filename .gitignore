@@ -31,3 +31,6 @@ __MACOSX/
 node_modules/
 .deploy-build/
 .wrangler/
+
+# 私人照片，不推上公開 repo
+IMG_6753.jpg
